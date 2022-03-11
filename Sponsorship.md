@@ -1,3 +1,3 @@
 # Trail Norte
 
-Trail Norte is a club at Del Norte that focuses on cleaning up local trails here in San Diego. Every weekend, a group of volunteers goes out to trails and removes invasive plants, cleans trash, and clears paths on the trail for people to walk. 
+Trail Norte is a club at Del Norte that focuses on cleaning up local trails here in San Diego. Justin Dorman and Raquib Alam are the presidents of this club and started this to improve the outdoors of our community. Every weekend, a group of volunteers goes out to trails and removes invasive plants, cleans trash, and clears paths on the trail for people to walk. They have also been involved in helping local rangers complete tasks to improve San Diego's outdoor areas. After every project, the club members go out to eat food together as additional team bonding.
