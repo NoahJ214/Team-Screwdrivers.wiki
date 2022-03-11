@@ -3,4 +3,4 @@
 - Github Admin: Manage the GitHub, commits, branches, make sure there are no errors when committing and pushing.
 - Deployment Manager: Uses a reverse proxy through a router to deploy the website onto the internet for access of other devices
 - Designer:
-- Technical Officer:
+- Technical Officer: Manage and design the functions of the website, adding functionality and technicals so that our website is interactive and intriguing.
