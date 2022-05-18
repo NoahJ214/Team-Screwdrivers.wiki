@@ -6,4 +6,7 @@
  - Geographical Location
  - - To have the user know where to go and find the trail that is on the calendar, allow user to find trail on google maps
  - - Put in trails into the google maps embed to users do not have to search for it
- - 
+ - Calendar
+ - - Only give access to the admin for adding of deleting events
+ - - Calendar should be updated regularly so users are up to date
+ - - Make sure times are added to each trail meet up/ group meeting
